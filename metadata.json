@@ -1,0 +1,6 @@
+{
+  "name": "Blissful Abodes",
+  "description": "Luxury hotel booking and full-stack property management platform with role-based customer, staff, and owner portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
